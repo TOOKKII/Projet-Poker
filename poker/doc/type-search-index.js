@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"business","l":"Carte"},{"p":"business","l":"Combinaison"},{"p":"business","l":"Couleur"},{"p":"service","l":"CroupierService"},{"p":"service.impl","l":"CroupierServiceImpl"},{"p":"<Unnamed>","l":"Main"}];updateSearchResults();
